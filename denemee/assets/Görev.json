@@ -1,0 +1,11 @@
+{
+    "roles": [
+      {"label": "Yazılım Geliştirici", "value": "yazılım geliştirici"},
+      {"label": "Satış Müdürü", "value": "satış müdürü"},
+      {"label": "Designer", "value": "designer"},
+      {"label": "Yazılım Geliştiriciw", "value": "yazılım geliştiriciw"},
+      {"label": "Satış Müdürüw", "value": "satış müdürüw"},
+      {"label": "Designerw", "value": "designerw"}
+    ]
+  }
+  

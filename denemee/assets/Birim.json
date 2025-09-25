@@ -1,0 +1,11 @@
+{
+    "departments": [
+      {"label": "Müdürlük", "value": "müdürlük"},
+      {"label": "Satış", "value": "satış"},
+      {"label": "Finance", "value": "finance"},
+      {"label": "Müdürlük2", "value": "müdürlük2"},
+      {"label": "Satış2", "value": "satış2"},
+      {"label": "Finance2", "value": "finance2"}
+    ]
+  }
+
